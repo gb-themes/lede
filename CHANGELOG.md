@@ -2,6 +2,15 @@
 
 Notable changes to Lede. Versions follow [semantic versioning](https://semver.org/); below 1.0, a minor version may include breaking changes, marked **Breaking**.
 
+## 0.1.1
+
+Fixes for what the benchmarks of the first public release found.
+
+- The hero band also carries a plain background colour: it is painted with `border-image`, which contrast checkers do not read, so they reported light text on the page colour
+- Green and red status colours are deeper, so success and error text, badges, buttons and progress bars pass AA contrast (the brighter Bootstrap defaults gave 2.8:1 to 4.4:1)
+- Carousel dots sit 12px apart, which gives each one the room a touch target needs
+- Components: the hidden loading skeleton no longer repeats `aria-hidden`
+
 ## 0.1.0
 
 First release.
