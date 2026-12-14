@@ -1,0 +1,37 @@
+<!-- title: Events -->
+<!-- description: Readings, signings and talks with Mira Holt: upcoming dates in Pune, Kochi, Bengaluru and online. -->
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs px-3"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Events</span></li></ol></nav>
+    <div class="row g-6">
+      <div class="col-12 lg:col-8 d-flex flex-column gap-6">
+        <section class="gb-panel">
+          <h1>Readings and <b>talks</b></h1>
+          <p class="lead">Come and say hello. Every event is free; seats are limited, so save one.</p>
+          <ul class="gb-events">
+            <li><span class="gb-date"><span>Mar</span><b>14</b></span><div><h2>Reading and signing</h2><p><time datetime="2027-03-14T18:00">Sun 14 March, 18:00 · Booklovers, Pune</time></p><p class="gb-small">Mira reads from The Lighthouse Year, answers questions and signs copies.</p></div><button type="button" class="btn gb-btn-light" data-gb-rsvp>Save a seat</button></li>
+            <li><span class="gb-date"><span>Mar</span><b>21</b></span><div><h2>Book club evening</h2><p><time datetime="2027-03-21T19:00">Sun 21 March, 19:00 · Harbour Library, Kochi</time></p><p class="gb-small">An open conversation about Salt and Paper. Bring your notes.</p></div><button type="button" class="btn gb-btn-light" data-gb-rsvp>Save a seat</button></li>
+            <li><span class="gb-date"><span>Apr</span><b>02</b></span><div><h2>Festival talk: writing the sea</h2><p><time datetime="2027-04-02T11:00">Fri 2 April, 11:00 · Literature Festival, Bengaluru</time></p><p class="gb-small">Mira on research, rewriting and why lighthouses keep turning up.</p></div><button type="button" class="btn gb-btn-light" data-gb-rsvp>Save a seat</button></li>
+            <li><span class="gb-date"><span>Apr</span><b>18</b></span><div><h2>Online reading</h2><p><time datetime="2027-04-18T17:00">Sun 18 April, 17:00 CEST · Online</time></p><p class="gb-small">A free live reading with questions in the chat. Link by email.</p></div><button type="button" class="btn gb-btn-light" data-gb-rsvp>Save a seat</button></li>
+          </ul>
+        </section>
+        <section class="gb-panel">
+          <h2 class="gb-block-title">On the <b>road</b></h2>
+          <div class="row g-4">
+            <div class="col-12 sm:col-6"><figure class="gb-figure mb-0"><img src="assets/images/photos/lede-signing.jpg" srcset="assets/images/photos/lede-signing-640.jpg 640w, assets/images/photos/lede-signing.jpg 960w" sizes="(width < 36rem) calc(100vw - 4.5rem), 22rem" alt="Mira Holt signing a book for a reader at a bookshop table" width="960" height="600" loading="lazy"><figcaption>Signing in Mumbai.</figcaption></figure></div>
+            <div class="col-12 sm:col-6"><figure class="gb-figure mb-0"><img src="assets/images/photos/lede-reading.jpg" srcset="assets/images/photos/lede-reading-640.jpg 640w, assets/images/photos/lede-reading.jpg 960w" sizes="(width < 36rem) calc(100vw - 4.5rem), 22rem" alt="Mira Holt reading aloud to a small audience in a bookshop" width="960" height="600" loading="lazy"><figcaption>An evening reading in Goa.</figcaption></figure></div>
+          </div>
+        </section>
+      </div>
+      <aside class="col-12 lg:col-4 d-flex flex-column gap-6" aria-label="Sidebar">
+        <section class="gb-panel gb-box10"><h2 class="gb-block-title">Invite <b>Mira</b></h2><p class="fs-sm">Book clubs, schools and festivals: write with your date and place.</p><a class="btn gb-btn-dark" href="contact.html">Send an invitation</a></section>
+        {{include:newsletter id=aside}}
+      </aside>
+    </div>
+    <script>
+      // Demo only: a real site saves the seat; this confirms it and marks the button
+      document.querySelectorAll('[data-gb-rsvp]').forEach((b) => b.addEventListener('click', () => {
+        const going = b.getAttribute('aria-pressed') === 'true';
+        b.setAttribute('aria-pressed', String(!going));
+        b.textContent = going ? 'Save a seat' : 'Seat saved ✓';
+        window.gbToast(going ? 'Seat released.' : `Seat saved: ${b.closest('li').querySelector('h3').textContent}.`);
+      }));
+    </script>

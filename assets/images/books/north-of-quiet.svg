@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <title>North of Quiet, stories by Mira Holt</title>
+  <rect width="200" height="300" fill="#1f2a24"/>
+  <path d="M0 210l40-60 30 34 40-70 50 66 40-40v160H0z" fill="#3d5a4a"/><path d="M0 240l50-40 40 26 50-46 60 50v60H0z" fill="#5f8a6e"/>
+  <path d="M110 114l12 18h-24z" fill="#e8efe9"/><circle cx="150" cy="70" r="12" fill="#e8efe9" opacity=".85"/>
+  <text x="100" y="44" text-anchor="middle" font-family="Avenir Next, Segoe UI, Helvetica Neue, sans-serif" font-size="12" letter-spacing="4" fill="#b9cfc0">MIRA HOLT</text>
+  <text x="100" y="276" text-anchor="middle" font-family="Iowan Old Style, Palatino, Georgia, serif" font-size="24" fill="#fff">North of Quiet</text>
+</svg>

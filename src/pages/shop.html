@@ -1,0 +1,21 @@
+<!-- title: Shop -->
+<!-- description: Buy Mira Holt’s books: hardback, paperback, e-book and audiobook, with signed copies from the author. -->
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs px-3"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Shop</span></li></ol></nav>
+    <div class="d-flex flex-column gap-6">
+      <section class="gb-panel">
+        <h1>The <b>books</b></h1>
+        <p class="lead">Every order from this page comes signed, with a bookmark. Free postage on two books or more.</p>
+        <p class="gb-small gb-demo-note">Demo page: these books and prices are examples, not real products for sale.</p>
+      </section>
+        <section class="gb-panel gb-shop-item"><img class="gb-cover" src="assets/images/books/lighthouse-year.svg" alt="Cover of The Lighthouse Year: a lighthouse on a dark sea under a beam of light" width="140" height="210"><div><h2 class="h4">The Lighthouse Year</h2><p>A keeper’s daughter, one winter, and the letters that change everything.</p><fieldset class="gb-formats"><legend class="gb-small">Format</legend><label class="gb-format"><input type="radio" name="fmt0" value="Hardback" checked><span>Hardback<b>€22</b></span></label><label class="gb-format"><input type="radio" name="fmt0" value="Paperback"><span>Paperback<b>€12</b></span></label><label class="gb-format"><input type="radio" name="fmt0" value="E-book"><span>E-book<b>€7</b></span></label><label class="gb-format"><input type="radio" name="fmt0" value="Audiobook"><span>Audiobook<b>€15</b></span></label></fieldset><button type="button" class="btn gb-btn-dark" data-gb-basket>Add to basket</button></div></section>
+        <section class="gb-panel gb-shop-item"><img class="gb-cover" src="assets/images/books/salt-and-paper.svg" alt="Cover of Salt and Paper: waves and paper boats" width="140" height="210"><div><h2 class="h4">Salt and Paper</h2><p>Two sisters run a seaside print shop and fall out over one headline.</p><fieldset class="gb-formats"><legend class="gb-small">Format</legend><label class="gb-format"><input type="radio" name="fmt1" value="Paperback" checked><span>Paperback<b>€11</b></span></label><label class="gb-format"><input type="radio" name="fmt1" value="E-book"><span>E-book<b>€6</b></span></label></fieldset><button type="button" class="btn gb-btn-dark" data-gb-basket>Add to basket</button></div></section>
+        <section class="gb-panel gb-shop-item"><img class="gb-cover" src="assets/images/books/north-of-quiet.svg" alt="Cover of North of Quiet: a small island under the northern sky" width="140" height="210"><div><h2 class="h4">North of Quiet</h2><p>Short stories from islands where the ferry comes twice a week.</p><fieldset class="gb-formats"><legend class="gb-small">Format</legend><label class="gb-format"><input type="radio" name="fmt2" value="Paperback" checked><span>Paperback<b>€10</b></span></label><label class="gb-format"><input type="radio" name="fmt2" value="E-book"><span>E-book<b>€5</b></span></label><label class="gb-format"><input type="radio" name="fmt2" value="Audiobook"><span>Audiobook<b>€12</b></span></label></fieldset><button type="button" class="btn gb-btn-dark" data-gb-basket>Add to basket</button></div></section>
+    </div>
+    <script>
+      // Demo only: a real shop adds the item to a basket; this shows the busy state, then confirms
+      document.querySelectorAll('[data-gb-basket]').forEach((b) => b.addEventListener('click', () => {
+        const item = b.closest('section'), fmt = item.querySelector('input:checked').value;
+        const done = window.gbBusy(b, 'Adding…');
+        setTimeout(() => { done(); window.gbToast(`Added: ${item.querySelector('h2').textContent}, ${fmt.toLowerCase()}.`); }, 700);
+      }));
+    </script>

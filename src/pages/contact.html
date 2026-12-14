@@ -1,0 +1,42 @@
+<!-- title: Contact -->
+<!-- description: Write to Mira Holt, or ask about events, interviews, translation rights and the press kit. -->
+    <div class="row g-6">
+      <div class="col-12 lg:col-8">
+        <section class="gb-panel">
+          <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Contact</span></li></ol></nav>
+          <h1>Get in <b>touch</b></h1>
+          <p class="gb-small">Write to Mira, or ask about events, interviews and rights. Mail is read every week. Fields marked * are required.</p>
+          <form id="contactForm" action="contact.html" data-bs-validate data-gb-summary novalidate>
+            <div class="row g-4">
+              <div class="col-12 sm:col-6"><div class="form-field"><div class="form-floating"><label for="cName">Name *</label><input type="text" placeholder=" " class="form-control" id="cName" autocomplete="name" required aria-describedby="cNameErr"></div><div class="invalid-feedback" id="cNameErr">Enter your name.</div></div></div>
+              <div class="col-12 sm:col-6"><div class="form-field"><div class="form-floating"><label for="cMail">Email *</label><input placeholder=" " class="form-control" id="cMail" type="email" autocomplete="email" required aria-describedby="cMailErr"></div><div class="invalid-feedback" id="cMailErr">Enter a valid email address, like name@example.com.</div></div></div>
+            </div>
+            <div class="form-field"><div class="form-floating"><label for="cTopic">Topic</label><select class="form-control" id="cTopic"><option>A note to Mira</option><option>Events and readings</option><option>Press and interviews</option><option>Rights and translations</option></select></div></div>
+            <div class="form-field"><div class="form-floating"><label for="cMsg">Message *</label><textarea placeholder=" " class="form-control" id="cMsg" rows="5" minlength="20" maxlength="1000" required aria-describedby="cMsgHelp cMsgErr"></textarea></div><small class="form-text gb-small" id="cMsgHelp">At least 20 characters.</small><div class="invalid-feedback" id="cMsgErr">Write at least 20 characters so we can help.</div></div>
+            <div class="form-field"><input type="checkbox" class="check" id="cConsent" required aria-describedby="cConsentErr"><label class="gb-small" for="cConsent">You may store my details to answer this message *</label><div class="invalid-feedback" id="cConsentErr">Please agree so we can reply.</div></div>
+            <button class="btn gb-btn-dark" type="submit">Send message</button>
+          </form>
+        </section>
+      </div>
+      <aside class="col-12 lg:col-4 d-flex flex-column gap-6" aria-label="Contact details">
+        <section class="gb-panel gb-box4">
+          <h2 class="gb-block-title">Write <b>to Mira</b></h2>
+          <ul class="list-unstyled gb-small d-grid gap-4 mb-0">
+            <li><b>Agent</b><br>Example Literary, 1 Example Road, Sample Town</li>
+            <li><b>Phone</b><br>+49 30 0000 0000, Mon–Fri 9–17</li>
+            <li><b>Email</b><br><a href="mailto:hello@example.com">hello@example.com</a></li>
+          </ul>
+        </section>
+        {{include:popular}}
+      </aside>
+    </div>
+    <script>
+      // Demo only: a real site posts the form here; this waits a moment, then confirms and clears it
+      document.getElementById('contactForm').addEventListener('submit', (e) => {
+        const form = e.currentTarget;
+        if (!form.checkValidity()) return; // gb-validate shows the errors
+        e.preventDefault();
+        const done = window.gbBusy(form.querySelector('[type=submit]'), 'Sending…');
+        setTimeout(() => { done(); form.reset(); window.gbToast('Thanks, your letter is on its way. Mail is read every week.'); }, 900);
+      });
+    </script>

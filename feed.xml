@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sample feed: replace example.com with your site's address and list your own posts -->
+<rss version="2.0">
+  <channel>
+    <title>Lede journal</title>
+    <link>https://example.com/blog.html</link>
+    <description>Notes on writing, reading and life on tour, by Mira Holt.</description>
+    <language>en</language>
+    <item><title>Writing the first draft in ninety days</title><link>https://example.com/article.html</link><guid isPermaLink="false">lede-first-draft</guid><pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate><description>Five hundred words before breakfast, and no rereading until the end.</description></item>
+    <item><title>What I learned on my first book tour</title><link>https://example.com/article.html</link><guid isPermaLink="false">lede-book-tour</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate><description>Six cities, one suitcase and a pen that ran dry in the first hour.</description></item>
+    <item><title>Ten books that taught me to write</title><link>https://example.com/article.html</link><guid isPermaLink="false">lede-ten-books</guid><pubDate>Tue, 17 Nov 2026 09:00:00 +0100</pubDate><description>The ones I reread whenever a chapter will not move.</description></item>
+    <item><title>How a cover gets made</title><link>https://example.com/article.html</link><guid isPermaLink="false">lede-cover</guid><pubDate>Fri, 30 Oct 2026 09:00:00 +0100</pubDate><description>Eleven sketches, two arguments and one lighthouse.</description></item>
+    <item><title>A reading list for long winters</title><link>https://example.com/article.html</link><guid isPermaLink="false">lede-winter-reading</guid><pubDate>Mon, 12 Oct 2026 09:00:00 +0200</pubDate><description>Seven novels set by the sea, for evenings when the ferry is not running.</description></item>
+  </channel>
+</rss>

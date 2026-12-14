@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <title>The Lighthouse Year, a novel by Mira Holt</title>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3550"/><stop offset=".7" stop-color="#1a6e94"/><stop offset="1" stop-color="#7fc9e3"/></linearGradient></defs>
+  <rect width="200" height="300" fill="url(#sky)"/>
+  <path d="M100 150 L-40 95 V205 Z" fill="#fdf6d8" opacity=".18"/><path d="M100 150 L240 110 V190 Z" fill="#fdf6d8" opacity=".12"/>
+  <path d="M92 152h16l6 96H86z" fill="#f4f1ea"/><path d="M89 186h22v8H89zM87 220h26v8H87z" fill="#c0392b"/>
+  <path d="M88 140h24v12H88z" fill="#24323d"/><circle cx="100" cy="146" r="5" fill="#ffe27a"/><path d="M86 140l14-12 14 12z" fill="#24323d"/>
+  <path d="M0 248q25-10 50 0t50 0 50 0 50 0v52H0z" fill="#0d3550"/><path d="M0 262q25-8 50 0t50 0 50 0 50 0v38H0z" fill="#0a2a40"/>
+  <text x="100" y="44" text-anchor="middle" font-family="Avenir Next, Segoe UI, Helvetica Neue, sans-serif" font-size="12" letter-spacing="4" fill="#cfe9f3">MIRA HOLT</text>
+  <text x="100" y="78" text-anchor="middle" font-family="Iowan Old Style, Palatino, Georgia, serif" font-size="24" fill="#fff">The Lighthouse</text>
+  <text x="100" y="104" text-anchor="middle" font-family="Iowan Old Style, Palatino, Georgia, serif" font-size="24" fill="#fff">Year</text>
+</svg>

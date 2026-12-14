@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <title>Salt and Paper, a novel by Mira Holt</title>
+  <rect width="200" height="300" fill="#efe6d6"/>
+  <circle cx="140" cy="200" r="62" fill="#d9573b"/><circle cx="70" cy="226" r="40" fill="#2f5d62" opacity=".9"/>
+  <path d="M30 150h140M30 158h110M30 166h125" stroke="#8a7d6a" stroke-width="2"/>
+  <text x="100" y="44" text-anchor="middle" font-family="Avenir Next, Segoe UI, Helvetica Neue, sans-serif" font-size="12" letter-spacing="4" fill="#5a4e3f">MIRA HOLT</text>
+  <text x="100" y="92" text-anchor="middle" font-family="Iowan Old Style, Palatino, Georgia, serif" font-size="28" fill="#2a241c">Salt and</text>
+  <text x="100" y="122" text-anchor="middle" font-family="Iowan Old Style, Palatino, Georgia, serif" font-size="28" fill="#2a241c">Paper</text>
+</svg>
