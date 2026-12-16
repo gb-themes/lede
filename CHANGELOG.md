@@ -2,6 +2,10 @@
 
 Notable changes to Lede. Versions follow [semantic versioning](https://semver.org/); below 1.0, a minor version may include breaking changes, marked **Breaking**.
 
+## 0.1.2
+
+- Components: five example blocks without a title are plain `div`s instead of `section`s, which clears the HTML checker's "Section lacks heading" warnings
+
 ## 0.1.1
 
 Fixes for what the benchmarks of the first public release found.
