@@ -4,6 +4,8 @@ A free Bootstrap 6 theme for authors and books. Book pages with excerpts and pra
 
 **[See the live demo](https://gb-themes.github.io/lede/)** · [Download the latest release](https://github.com/gb-themes/lede/releases/latest)
 
+For the back office behind the site there is [Lede Admin](https://github.com/gb-themes/lede-admin) in the same look ([demo](https://gb-themes.github.io/lede-admin/)).
+
 ## What you get
 
 - 27 ready pages: home, book, author, events, shop, press kit, journal, article, contact, search, archive, profile, sign-in and password pages, legal pages, a brand page and a 404
